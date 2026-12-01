@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "古今醫書目錄（京都大學 RB00002493）轉錄 / Kokon isho mokuroku (Catalogue of Medical Books, Ancient and Modern): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/kokon-isho-mokuroku-kyoto-rb00002493",
+  "url": "https://github.com/poplolioi11/kokon-isho-mokuroku-kyoto-rb00002493",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "東亞醫學史",
+    "History of East Asian Medicine",
+    "醫學",
+    "Medicine",
+    "醫籍目錄",
+    "Medical Bibliography",
+    "書籍史",
+    "History of the Book",
+    "圖書分類",
+    "Library Classification",
+    "江戶時代",
+    "Edo Period",
+    "漢文",
+    "Classical Chinese",
+    "眼科",
+    "Ophthalmology",
+    "牙科",
+    "Dentistry",
+    "古今醫書目錄",
+    "Kokon isho mokuroku",
+    "大高知道",
+    "丹波元簡",
+    "Taki Motoyasu"
+  ],
+  "doi": "10.5281/zenodo.24729351"
+}
